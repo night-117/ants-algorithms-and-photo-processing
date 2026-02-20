@@ -1,0 +1,5 @@
+D:\ants_algorithms\venv\Scripts\python.exe D:\ants_algorithms\4.py 
+Отриманий найкоротший шлях: 1765 км
+Отриманий маршрут: Вінниця->Дніпро->Донецьк
+
+Process finished with exit code 0
